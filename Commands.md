@@ -15,3 +15,9 @@ To use, stand anywhere within the TARDIS. Then run the command.
 The command will output `door_offset` `block_offset` and `default_rotation`. `block_offset` is a static value and is standardized with Dalek Mod interior specifications.
 
 To use, stand where you wish the door to be and look outwards. Then run the command.
+
+## Give Chameleon Cartridge Command
+`/dev-cartridge <exterior_location>` is used to give the executor a working chameleon cartridge.
+The command will give the executor a chameleon cartridge with NBT based upon the provided TARDIS exterior.
+
+`<exterior_location>` is a resource location of the TARDIS exterior that will be used. Ex: "dalekmod:tardis_capsule"
